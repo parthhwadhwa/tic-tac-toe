@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TIC TAC TOE</h1>
+            <p class="subtitle">Classic Two Player Game</p>
+        </header>
+
+        <div class="game-info">
+            <div class="player-display">
+                <div class="current-player">
+                    <span id="current-player-text">Player X's Turn</span>
+                </div>
+                <div class="score-board">
+                    <div class="score">
+                        <span class="player-x">Player X: </span>
+                        <span id="score-x">0</span>
+                    </div>
+                    <div class="score">
+                        <span class="player-o">Player O: </span>
+                        <span id="score-o">0</span>
+                    </div>
+                    <div class="score">
+                        <span class="draws">Draws: </span>
+                        <span id="score-draws">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <div class="game-board" id="gameBoard">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+
+        <div class="game-status">
+            <div id="game-message" class="message"></div>
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn" class="control-btn">Reset Game</button>
+            <button id="new-game-btn" class="control-btn">New Game</button>
+            <button id="reset-scores-btn" class="control-btn secondary">Reset Scores</button>
+        </div>
+
+        <div class="game-rules">
+            <h3>How to Play:</h3>
+            <ul>
+                <li>Players take turns clicking on empty cells</li>
+                <li>Player X goes first, then Player O</li>
+                <li>Get 3 in a row (horizontal, vertical, or diagonal) to win</li>
+                <li>If all cells are filled with no winner, it's a draw</li>
+                <li>Click "Reset Game" to clear the board</li>
+                <li>Click "New Game" to start fresh with same scores</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
